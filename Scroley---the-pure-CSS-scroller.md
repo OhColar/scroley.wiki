@@ -54,6 +54,11 @@ Below is the mark up to display your scroller and items. You can put any HTML in
 ### Mobile only Scroley
 Simply add the class `.scroley-mob` to the `.scroley-container` and your scroller will only kick in on smaller screens (less than 1024px)
 
+### Mobile Swipe enabled
+Simply add the class `.scroley-swipe` to the `.scroley-container` and your scroller will enable touch swipe controls on smaller screens (less than 1024px)
+
+
+
 ## HTML example
 ```
 <!-- Scroley container -->
